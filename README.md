@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/btv-dark.svg">
-    <img src="assets/btv-light.svg" width="180" alt="btv">
-  </picture>
+  <img src="assets/btv.svg" width="184" height="66" alt="btv">
 </p>
 
 <p align="center">
