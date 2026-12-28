@@ -30,22 +30,20 @@
 
 ## Downloads
 
-We’re preparing the first public preview. Select **Watch → Custom → Releases** at the top of this repository to get notified.
+[**btv 0.1.0 · Public preview**](https://github.com/getbtv/btv/releases/tag/v0.1.0) includes mpv on every platform. Choose one download for your computer.
 
-Once the preview is available, open [Releases](https://github.com/getbtv/btv/releases) and choose the file for your system under **Assets**.
+| Platform | Download | Install |
+| --- | --- | --- |
+| macOS 15+ on Apple silicon | [Disk image](https://github.com/getbtv/btv/releases/download/v0.1.0/btv-0.1.0-macOS-arm64.dmg) | Drag btv to Applications. |
+| Windows x64 | [Installer](https://github.com/getbtv/btv/releases/download/v0.1.0/btv-0.1.0-Windows-x86_64.exe) | Run the installer and open btv from Start. |
+| Linux x86-64 | [AppImage](https://github.com/getbtv/btv/releases/download/v0.1.0/btv-0.1.0-Linux-x86_64.AppImage) | Make the file executable and open it. |
+| Linux ARM64 | [AppImage](https://github.com/getbtv/btv/releases/download/v0.1.0/btv-0.1.0-Linux-arm64.AppImage) | Make the file executable and open it. |
 
-| Platform | File ending |
-| --- | --- |
-| macOS 15+ on Apple silicon | `macOS-arm64.dmg` |
-| Windows x64 | `Windows-x86_64.exe` |
-| Linux x86-64 | `Linux-x86_64.AppImage` |
-| Linux ARM64 | `Linux-arm64.AppImage` |
+**Before installing** · The Mac app is ad hoc signed and hasn’t been notarized. The Windows installer is unsigned. Your system may warn you or block installation.
 
-On macOS, drag btv to Applications. On Windows, run the installer. On Linux, make the AppImage executable and open it. Linux requires a compatible Vulkan driver.
+Windows and Linux are experimental. Linux requires a compatible Vulkan driver and desktop environment. If **Browse** is unavailable, paste the playlist path instead.
 
-**Windows and Linux are experimental.** On Linux, **Browse** uses the desktop’s file picker. If it’s unavailable, paste the playlist path instead.
-
-The matching `.sha256` file lets you verify your download. GitHub’s source archives contain only this README and its images.
+[Release notes and checksums](https://github.com/getbtv/btv/releases/tag/v0.1.0) · Select **Watch → Custom → Releases** to get notified about updates.
 
 ## Add your first playlist
 
