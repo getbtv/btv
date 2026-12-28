@@ -23,7 +23,7 @@
 - **Personal favourites.** Scroll through thousands of channels without turning pages. Star the ones you watch most in each playlist.
 - **One-click playback.** Click a channel name or logo to watch live. Every download includes mpv.
 - **Keyboard navigation.** Move through the guide with the arrow keys. Hold Command or Ctrl for two seconds to reveal toolbar shortcuts.
-- **Offline browsing on macOS.** Reopen your last playlist and saved guide without waiting for a download. Choose **Refresh** when you want new listings.
+- **Offline browsing.** Reopen your last playlist, favourites, saved listings and cached logos on all three platforms. Choose **Refresh** to update the guide. Live streams still need a connection.
 
 > **Try the quick switcher**<br>
 > Search for a playlist with `@home`, a group with `/sport` or a channel with `#rally`. Press Enter on a channel to play it without losing your place in the guide.
@@ -43,7 +43,7 @@ Once the preview is available, open [Releases](https://github.com/getbtv/btv/rel
 
 On macOS, drag btv to Applications. On Windows, run the installer. On Linux, make the AppImage executable and open it. Linux requires a compatible Vulkan driver.
 
-**Windows and Linux are experimental.** Playlists and favourites last for the current session on these platforms. Offline storage, logos and the file picker are currently available on macOS only.
+**Windows and Linux are experimental.** On Linux, **Browse** uses the desktop’s file picker. If it’s unavailable, paste the playlist path instead.
 
 The matching `.sha256` file lets you verify your download. GitHub’s source archives contain only this README and its images.
 
@@ -57,4 +57,4 @@ btv doesn’t supply channels or subscriptions. The screenshot uses fictional ch
 
 ## Privacy
 
-btv connects directly to your providers for playlists, listings, artwork and live streams. On macOS, btv stores playlist URLs and credentials in plain text under your user account. Keep these details out of public issues and screenshots.
+btv connects directly to your providers for playlists, listings, artwork and live streams. On all three platforms, btv stores playlist URLs and credentials in plain text under your user account. Keep these details out of public issues and screenshots.
