@@ -19,31 +19,33 @@
 
 - **Multiple playlists.** Open an M3U or M3U8 file, paste a URL or sign in with Xtream Codes. Switch playlists while another one refreshes.
 - **72-hour programme guide.** Scroll ahead with channel names pinned in place. Open a show to read its description or see how much time is left on a live broadcast.
-- **Quick switcher.** Press <kbd>⌘K</kbd> on macOS or <kbd>Ctrl+K</kbd> on Windows and Linux to search playlists, groups and channels from one place.
+- **Quick switcher.** Press <kbd>⌘K</kbd> on macOS or <kbd>Ctrl+K</kbd> on Windows and Linux to search playlists, groups, channels and programme titles.
 - **Personal favourites.** Scroll through thousands of channels without turning pages. Star the ones you watch most in each playlist.
+- **Recently watched.** Jump back to the previous channel with <kbd>⌘P</kbd> or <kbd>Ctrl+P</kbd>. Each playlist remembers up to 20 channels. Remove one or clear the whole history.
+- **Scheduled refresh.** Update each playlist and guide manually, every 6 or 12 hours, or daily at a time you choose. If btv was closed, it catches up when you reopen it.
 - **One-click playback.** Click a channel name or logo to watch live. Every download includes mpv.
 - **Keyboard navigation.** Move through the guide with the arrow keys. Hold Command or Ctrl for two seconds to reveal toolbar shortcuts.
-- **Offline browsing.** Reopen your last playlist, favourites, saved listings and cached logos on all three platforms. Choose **Refresh** to update the guide. Live streams still need a connection.
+- **Offline browsing.** Reopen your last playlist, favourites, saved listings and cached logos on all three platforms. Live streams still need a connection.
 
 > **Try the quick switcher**<br>
-> Search for a playlist with `@home`, a group with `/sport` or a channel with `#rally`. Press Enter on a channel to play it without losing your place in the guide.
+> Search for a playlist with `@home`, a group with `/sport` or a channel with `#rally`. Use `?planet earth` to search titles or `??antarctica` to include programme descriptions. Press Enter on a channel to play it without losing your place in the guide.
 
 ## Downloads
 
-[**btv 0.1.0 · Public preview**](https://github.com/getbtv/btv/releases/tag/v0.1.0) includes mpv on every platform. Choose one download for your computer.
+[**btv 0.2.0 · Public preview**](https://github.com/getbtv/btv/releases/tag/v0.2.0) includes mpv on every platform. Choose one download for your computer.
 
 | Platform | Download | Install |
 | --- | --- | --- |
-| macOS 15+ on Apple silicon | [Disk image](https://github.com/getbtv/btv/releases/download/v0.1.0/btv-0.1.0-macOS-arm64.dmg) | Drag btv to Applications. |
-| Windows x64 | [Installer](https://github.com/getbtv/btv/releases/download/v0.1.0/btv-0.1.0-Windows-x86_64.exe) | Run the installer and open btv from Start. |
-| Linux x86-64 | [AppImage](https://github.com/getbtv/btv/releases/download/v0.1.0/btv-0.1.0-Linux-x86_64.AppImage) | Make the file executable and open it. |
-| Linux ARM64 | [AppImage](https://github.com/getbtv/btv/releases/download/v0.1.0/btv-0.1.0-Linux-arm64.AppImage) | Make the file executable and open it. |
+| macOS 15+ on Apple silicon | [Disk image](https://github.com/getbtv/btv/releases/download/v0.2.0/btv-0.2.0-macOS-arm64.dmg) | Drag btv to Applications. |
+| Windows x64 | [Installer](https://github.com/getbtv/btv/releases/download/v0.2.0/btv-0.2.0-Windows-x86_64.exe) | Run the installer and open btv from Start. |
+| Linux x86-64 | [AppImage](https://github.com/getbtv/btv/releases/download/v0.2.0/btv-0.2.0-Linux-x86_64.AppImage) | Make the file executable and open it. |
+| Linux ARM64 | [AppImage](https://github.com/getbtv/btv/releases/download/v0.2.0/btv-0.2.0-Linux-arm64.AppImage) | Make the file executable and open it. |
 
 **Before installing** · The Mac app is ad hoc signed and hasn’t been notarized. The Windows installer is unsigned. Your system may warn you or block installation.
 
 Windows and Linux are experimental. Linux requires a compatible Vulkan driver and desktop environment. If **Browse** is unavailable, paste the playlist path instead.
 
-[Release notes and checksums](https://github.com/getbtv/btv/releases/tag/v0.1.0) · Select **Watch → Custom → Releases** to get notified about updates.
+[Release notes and checksums](https://github.com/getbtv/btv/releases/tag/v0.2.0) · Select **Watch → Custom → Releases** to get notified about updates.
 
 ## Add your first playlist
 
